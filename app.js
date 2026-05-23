@@ -109,6 +109,7 @@ console.log(x); //スコープの範囲が関数foo内であり、その外か�
 //＝＝＝＝＝＝＝＝＝応用編
 
 
+
 let random = Math.floor(Math.random() * 10);
 console.log(random); //Q1
 
