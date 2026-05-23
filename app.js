@@ -5,7 +5,7 @@ console.log("私のニックネームは" + nickname + "です。年齢は" + ag
 
 let languages = ['JavaScript', 'PHP', 'Ruby', 'Python', 'Go'];
 
-console.log(languages);
+//console.log(languages);
 
 let templateText = `私の好きな言語は${languages[0]}です。次は${languages[3]}を勉強してみたいです。`
 
@@ -43,20 +43,18 @@ console.log(playerList[1].favorites[1]); // Q4
 
 let sum = playerList[0].age + playerList[1].age + playerList[2].age;
 
-console.log(sum / playerList.length); //Q5
+console.log(sum / 3); //Q5
 
 
 function sayHello() {
-  let Q6Hello = "Hello";
-  return Q6Hello;
+ console.log("Hello")
 }
-console.log(sayHello()); 
+sayHello(); 
 
 const sayWorld = function() {
-  let Q6World = "World";
-  return Q6World;
+  console.log("world")
 }
-console.log(sayWorld()); //Q6
+sayWorld(); //Q6
 
 
 user.birthday = "2000-09-27"
